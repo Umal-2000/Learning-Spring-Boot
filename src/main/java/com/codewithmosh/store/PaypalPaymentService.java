@@ -1,7 +1,10 @@
 package com.codewithmosh.store;
 
-import com.codewithmosh.PaymentSevice;
+import org.springframework.context.annotation.Primary;
+import org.springframework.stereotype.Service;
 
+@Service
+@Primary
 public class PaypalPaymentService implements PaymentSevice {
 
     @Override

@@ -1,4 +1,4 @@
-package com.codewithmosh;
+package com.codewithmosh.store;
 
 public interface PaymentSevice {
 
